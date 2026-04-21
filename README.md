@@ -169,7 +169,8 @@ streamlit run app.py
 # PARTE 2: GitHub
 
 ```
-git init
+Crear un repositorio y vincular con lo realizado en el local
+Subir los cambios
 git add .
 git commit -a -m "version funcional local"
 git push
